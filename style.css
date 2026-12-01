@@ -1,0 +1,117 @@
+        h1 {
+            color: #C69C6D;
+            font-size: 38px;
+            font-weight: normal;
+            font-family: Georgia, serif;
+            font-style: italic;
+            letter-spacing: 2px;
+        }
+
+        body {
+            background-color: #f2f2f2;
+            color: #3E2723;
+            font-family: Arial, sans-serif;
+        }
+
+        nav {
+            background-color: #3E2723;
+            padding: 28px;
+            text-align: center;
+            border-radius: 12px;
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+        }
+
+        nav a {
+            color: #F5E6CC;
+            text-decoration: none;
+            transition: 0.3s;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            color: #C69C6D;
+        }
+
+        .principal {
+            background-color: #3E2723;
+            padding: 30px;
+            border: 1px solid #3E2723;
+            text-align: center;
+            border-radius: 12px;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+            margin-bottom: 16px;
+        }
+
+        .slogan {
+            background-color: #F5E6CC;
+            padding: 12px;
+            border: 1px solid #F5E6CC;
+            text-align: center;
+            border-radius: 12px;
+        }
+
+        .slogan h4 {
+            font-size: 24px;
+        }
+
+        .slogan h5 {
+            font-size: 16px;
+        }
+
+        .principal,
+        .slogan,
+        nav {
+            margin-bottom: 12px;
+        }
+
+        main {
+            padding: 20px;
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            margin: 0 auto;
+            max-width: 80%;
+        }
+
+        main h3 {
+            color: #5D4037;
+            font-size: 22px;
+            text-align: center;
+            letter-spacing: 1px;
+        }
+
+        main p {
+            line-height: 1.6;
+            padding: 12px;
+        }
+
+        img {
+            display: block;
+            width: 100%;
+            max-width: 420px;
+            height: auto;
+            margin: 24px auto;
+            border-radius: 14px;
+            transition: 0.3s;
+        }
+
+        img:hover {
+            transform: scale(1.05);
+        }
+
+        .destaques li {
+            list-style: none;
+            padding: 18px;
+            background-color: #F5E6CC;
+            border-radius: 12px;
+            transition: 0.3s;
+            margin-bottom: 15px;
+            border-left: 5px solid #C69C6D;
+        }
+
+        .destaques li:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+        }
