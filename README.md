@@ -15,11 +15,11 @@ O site apresenta informações sobre a empresa, seu cardápio e formas de contat
 
 ## 🛠️ Tecnologias utilizadas
 
-- HTML5 e CSS
+- HTML5 e CSS3
 
 ## 🎯 Objetivo
 
-Praticar a criação de páginas web, navegação entre páginas, formulários, tabelas, listas, imagens e estrutura semântica do HTML.
+Praticar a criação de páginas web, navegação entre páginas, formulários, tabelas, listas, imagens e estrutura semântica do HTML. Além e CSS e JavaScript
 
 ## 👨‍💻 Desenvolvedor
 
